@@ -11,6 +11,7 @@ I'm learning Python through online courses and with the help of AI tools, which 
 | # | Project | What it does | Concepts practiced |
 |---|---------|--------------|--------------------|
 | 01 | [cash-machine](./01-cash-machine) | Console ATM with a PIN, a menu, balance, deposits and withdrawals | `while` loops, `if/elif/else`, `input()`, input validation, constants, boolean flags, counters, f-strings |
+| 02 | [collatz-hypothesis](./02-collatz-hypothesis) | Prints every step of the Collatz sequence for a number and counts the steps until it reaches 1 | `while` loops, `%` and `//`, input validation, counters |
 
 More exercises will be added as I learn new topics.
 
@@ -19,9 +20,11 @@ More exercises will be added as I learn new topics.
 ```
 python-practice/
 ├── README.md
-└── 01-cash-machine/
-    ├── README.md
-    └── cash_machine.py
+├── 01-cash-machine/
+│   ├── README.md
+│   └── cash_machine.py
+└── 02-collatz-hypothesis/
+    └── collatz_hypothesis.py
 ```
 
 ## How to run an exercise
