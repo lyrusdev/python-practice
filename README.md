@@ -12,6 +12,7 @@ I'm learning Python through online courses and with the help of AI tools, which 
 |---|---------|--------------|--------------------|
 | 01 | [cash-machine](./01-cash-machine) | Console ATM with a PIN, a menu, balance, deposits and withdrawals | `while` loops, `if/elif/else`, `input()`, input validation, constants, boolean flags, counters, f-strings |
 | 02 | [collatz-hypothesis](./02-collatz-hypothesis) | Prints every step of the Collatz sequence for a number and counts the steps until it reaches 1 | `while` loops, `%` and `//`, input validation, counters |
+| 03 | [guess-the-number](./03-guess-the-number) | Console game where you guess a secret number with higher/lower hints and an attempt counter | `while` loops, `if/elif/else`, `input()`, input validation, boolean flags, counters, `continue`, f-strings |
 
 More exercises will be added as I learn new topics.
 
@@ -23,8 +24,10 @@ python-practice/
 ├── 01-cash-machine/
 │   ├── README.md
 │   └── cash_machine.py
-└── 02-collatz-hypothesis/
-    └── collatz_hypothesis.py
+├── 02-collatz-hypothesis/
+│   └── collatz_hypothesis.py
+└── 03-guess-the-number/
+    └── guess_the_number.py
 ```
 
 ## How to run an exercise
