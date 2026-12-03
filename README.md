@@ -12,7 +12,7 @@ I'm learning Python through online courses and with the help of AI tools, which 
 |---|---------|--------------|--------------------|
 | 01 | [cash-machine](./01-cash-machine) | Console ATM with a PIN, a menu, balance, deposits and withdrawals | `while` loops, `if/elif/else`, `input()`, input validation, constants, boolean flags, counters, f-strings |
 | 02 | [collatz-hypothesis](./02-collatz-hypothesis) | Prints every step of the Collatz sequence for a number and counts the steps until it reaches 1 | `while` loops, `%` and `//`, input validation, counters |
-| 03 | [guess-the-number](./03-guess-the-number) | Console game where you guess a secret number with higher/lower hints and an attempt counter | `while` loops, `if/elif/else`, `input()`, input validation, boolean flags, counters, `continue`, f-strings |
+| 03 | [guess-the-number](./03-guess-the-number) | Console game where you guess a secret number from 1 to 100 in up to 7 attempts, with higher/lower hints. Invalid input doesn't use up attempts, but 3 in a row end the game | `while` loops with compound conditions, `if/elif/else`, `continue`, input validation (`strip()`, `isdigit()`, range checks), constants, boolean flags, counters, f-strings |
 
 More exercises will be added as I learn new topics.
 
