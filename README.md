@@ -13,6 +13,7 @@ I'm learning Python through online courses and with the help of AI tools, which 
 | 01 | [cash-machine](./01-cash-machine) | Console ATM with a PIN, a menu, balance, deposits and withdrawals | `while` loops, `if/elif/else`, `input()`, input validation, constants, boolean flags, counters, f-strings |
 | 02 | [collatz-hypothesis](./02-collatz-hypothesis) | Prints every step of the Collatz sequence for a number and counts the steps until it reaches 1 | `while` loops, `%` and `//`, input validation, counters |
 | 03 | [guess-the-number](./03-guess-the-number) | Console game where you guess a secret number from 1 to 100 in up to 7 attempts, with higher/lower hints. Invalid input doesn't use up attempts, but 3 in a row end the game | `while` loops with compound conditions, `if/elif/else`, `continue`, input validation (`strip()`, `isdigit()`, range checks), constants, boolean flags, counters, f-strings |
+| 04 | [bubble-sort](./04-bubble-sort) | Sorts a list with bubble sort and prints it after each pass. Each pass compares one pair fewer than the last, and the loop stops after a pass with no swaps | `while` with a boolean flag, `for` with `range()`, list indexing, swapping two values in one line, counters |
 
 More exercises will be added as I learn new topics.
 
@@ -26,8 +27,10 @@ python-practice/
 │   └── cash_machine.py
 ├── 02-collatz-hypothesis/
 │   └── collatz_hypothesis.py
-└── 03-guess-the-number/
-    └── guess_the_number.py
+├── 03-guess-the-number/
+│   └── guess_the_number.py
+└── 04-bubble-sort/
+    └── bubble_sort.py
 ```
 
 ## How to run an exercise
@@ -48,8 +51,9 @@ python-practice/
 - [x] Variables, `input()`, `if/else`
 - [x] `while` and `for` loops
 - [x] Validating user input without crashing the program
+- [x] Lists: indexing, methods and sorting
+- [ ] Tuples and dictionaries
 - [ ] Functions
-- [ ] Lists, tuples and dictionaries
 - [ ] Error handling with `try/except`
 - [ ] Working with files
 - [ ] Modules and libraries
