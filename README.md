@@ -14,6 +14,7 @@ I'm learning Python through online courses and with the help of AI tools, which 
 | 02 | [collatz-hypothesis](./02-collatz-hypothesis) | Prints every step of the Collatz sequence for a number and counts the steps until it reaches 1 | `while` loops, `%` and `//`, input validation, counters |
 | 03 | [guess-the-number](./03-guess-the-number) | Console game where you guess a random secret number from 1 to 100 in up to 7 attempts, with higher/lower hints. Invalid input doesn't use up attempts, but 3 in a row end the game. When a round ends you can play again, with the counters and the number reset | `while` loops with compound conditions, nested loops, `if/elif/else`, `continue`, `random.randint()`, input validation (`strip()`, `isdigit()`, range checks), constants, boolean flags, counters, f-strings |
 | 04 | [bubble-sort](./04-bubble-sort) | Sorts a list with bubble sort and prints it after each pass. Each pass compares one pair fewer than the last, and the loop stops after a pass with no swaps | `while` with a boolean flag, `for` with `range()`, list indexing, swapping two values in one line, counters |
+| 05 | [grade-report](./05-grade-report) | Asks for the name and grade of 5 students, then prints the list and the group average | parallel lists, `append()`, `for` with `range()` and `len()`, `float()`, accumulator, f-string number formatting |
 
 More exercises will be added as I learn new topics.
 
@@ -29,8 +30,10 @@ python-practice/
 │   └── collatz_hypothesis.py
 ├── 03-guess-the-number/
 │   └── guess_the_number.py
-└── 04-bubble-sort/
-    └── bubble_sort.py
+├── 04-bubble-sort/
+│   └── bubble_sort.py
+└── 05-grade-report/
+    └── grade_report.py
 ```
 
 ## How to run an exercise
