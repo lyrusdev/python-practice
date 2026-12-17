@@ -36,13 +36,18 @@ for i in range(len(names)):
 average = total / len(grades)
 
 # Find the highest grade and who got it
-top_name = names[0]
+top_names = []
 top_grade = grades[0]
 
 for i in range(len(grades)):
     if grades[i] > top_grade:
-        top_name = names[i]
         top_grade = grades[i]
 
+for i in range(len(grades)):
+    if top_grade == grades[i]:
+        top_names.append(names[i])
+
 print(f"\nPromedio: {average:.2f}")
-print(f"Mejor nota: {top_grade:.2f} ({top_name})")
+
+top_students = ", ".join(top_names)
+print(f"Mejor nota: {top_grade:.2f} ({top_students})")
