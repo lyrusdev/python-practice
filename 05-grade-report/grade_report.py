@@ -36,26 +36,26 @@ for i in range(len(names)):
 average = total / len(grades)
 
 # Find the highest and lowest grades and who got them
-top_names = []
-top_grade = grades[0]
-low_names = []
-low_grade = grades[0]
+highest_names = []
+highest_grade = grades[0]
+lowest_names = []
+lowest_grade = grades[0]
 
 for i in range(len(grades)):
-    if grades[i] > top_grade:
-        top_grade = grades[i]
-    if grades[i] < low_grade:
-        low_grade = grades[i]
+    if grades[i] > highest_grade:
+        highest_grade = grades[i]
+    if grades[i] < lowest_grade:
+        lowest_grade = grades[i]
 
 for i in range(len(grades)):
-    if top_grade == grades[i]:
-        top_names.append(names[i])
-    if low_grade == grades[i]:
-        low_names.append(names[i])
+    if highest_grade == grades[i]:
+        highest_names.append(names[i])
+    if lowest_grade == grades[i]:
+        lowest_names.append(names[i])
 
 print(f"\nPromedio: {average:.2f}")
 
-top_students = ", ".join(top_names)
-low_students = ", ".join(low_names)
-print(f"Mejor nota: {top_grade:.2f} ({top_students})")
-print(f"Peor nota: {low_grade:.2f} ({low_students})")
+highest_names_text = ", ".join(highest_names)
+lowest_names_text = ", ".join(lowest_names)
+print(f"Mejor nota: {highest_grade:.2f} ({highest_names_text})")
+print(f"Peor nota: {lowest_grade:.2f} ({lowest_names_text})")
