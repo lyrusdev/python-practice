@@ -35,19 +35,27 @@ for i in range(len(names)):
 # Calculate the average
 average = total / len(grades)
 
-# Find the highest grade and who got it
+# Find the highest and lowest grades and who got them
 top_names = []
 top_grade = grades[0]
+low_names = []
+low_grade = grades[0]
 
 for i in range(len(grades)):
     if grades[i] > top_grade:
         top_grade = grades[i]
+    if grades[i] < low_grade:
+        low_grade = grades[i]
 
 for i in range(len(grades)):
     if top_grade == grades[i]:
         top_names.append(names[i])
+    if low_grade == grades[i]:
+        low_names.append(names[i])
 
 print(f"\nPromedio: {average:.2f}")
 
 top_students = ", ".join(top_names)
+low_students = ", ".join(low_names)
 print(f"Mejor nota: {top_grade:.2f} ({top_students})")
+print(f"Peor nota: {low_grade:.2f} ({low_students})")
