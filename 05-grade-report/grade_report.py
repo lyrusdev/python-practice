@@ -74,6 +74,16 @@ print(f"Aprobados: {passed_count} | Reprobados: {failed_count}")
 average = total / len(grades)
 print(f"\nPromedio: {average:.2f}")
 
+# Collect students at or above the rounded average
+at_or_above_average_names = []
+for i in range(len(grades)):
+    # Compare rounded values so eligibility matches the 2-decimal average shown in output
+    if round(grades[i], 2) >= round(average, 2):
+        at_or_above_average_names.append(names[i])
+
+at_or_above_average_names_text = ", ".join(at_or_above_average_names)
+print(f"Estudiantes con nota igual o superior al promedio: {at_or_above_average_names_text}")
+
 # Find the highest and lowest grades and who got them
 highest_names = []
 highest_grade = grades[0]
@@ -94,5 +104,5 @@ for i in range(len(grades)):
 
 highest_names_text = ", ".join(highest_names)
 lowest_names_text = ", ".join(lowest_names)
-print(f"Mejor nota: {highest_grade:.2f} ({highest_names_text})")
+print(f"\nMejor nota: {highest_grade:.2f} ({highest_names_text})")
 print(f"Peor nota: {lowest_grade:.2f} ({lowest_names_text})")
