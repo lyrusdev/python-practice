@@ -20,7 +20,7 @@ for i in range(STUDENT_COUNT):
 
         if grade_input.replace(".", "", 1).isdigit():
             grade = float(grade_input)
-            if MIN_GRADE <= grade and MAX_GRADE >= grade:
+            if MIN_GRADE <= grade <= MAX_GRADE:
                 is_valid = True
         if not is_valid:
             print(f"Nota inválida ({MIN_GRADE} a {MAX_GRADE}, usa punto decimal)")
