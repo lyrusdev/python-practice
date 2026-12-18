@@ -36,7 +36,7 @@ for i in range(len(names)):
     print(f"{names[i]}: {grades[i]:.2f}")
     total += grades[i]
 
-# ranking of students from top to lower
+# Ranking of students from top to lower
 sorted_names = names[:]
 sorted_grades = grades[:]
 swapped = True
@@ -57,7 +57,7 @@ while swapped:
 for i in range(len(sorted_grades)):
     print(f"{i + 1}. {sorted_names[i]} - {sorted_grades[i]:.2f}")
 
-# summary of students who passed and failed
+# Summary of students who passed and failed
 print("\n--- Conteo de aprobados y reprobados ---")
 passed_count = 0
 failed_count = 0
