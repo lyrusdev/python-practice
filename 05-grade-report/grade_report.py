@@ -40,19 +40,19 @@ for i in range(len(names)):
 sorted_names = names[:]
 sorted_grades = grades[:]
 swapped = True
-pass_count = 0
+sort_passes_done = 0
 
 print("\n--- Ranking de Estudiantes ---")
 while swapped:
     swapped = False
 
-    for i in range(len(sorted_grades) - 1 - pass_count):
+    for i in range(len(sorted_grades) - 1 - sort_passes_done):
         if sorted_grades[i] < sorted_grades[i + 1]:
             sorted_grades[i], sorted_grades[i + 1] = sorted_grades[i + 1], sorted_grades[i]
             sorted_names[i], sorted_names[i + 1] = sorted_names[i + 1], sorted_names[i]
             swapped = True
 
-    pass_count += 1
+    sort_passes_done += 1
 
 for i in range(len(sorted_grades)):
     print(f"{i + 1}. {sorted_names[i]} - {sorted_grades[i]:.2f}")
