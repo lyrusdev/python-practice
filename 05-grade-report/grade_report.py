@@ -1,9 +1,12 @@
 
 names = []
 grades = []
+STUDENT_COUNT = 5
+MIN_GRADE = 0
+MAX_GRADE = 10
 
-# Collect names and grades for 5 students
-for i in range(5):
+# Collect names and grades for STUDENT_COUNT students
+for i in range(STUDENT_COUNT):
     # Ensure the student name is not empty
     name_input = input(f"Nombre del estudiante {i + 1}: ").strip()
     while name_input == "":
@@ -16,10 +19,10 @@ for i in range(5):
 
         if grade_input.replace(".", "", 1).isdigit():
             grade = float(grade_input)
-            if grade >= 0 and grade <= 10:
+            if MIN_GRADE <= grade and MAX_GRADE >= grade:
                 is_valid = True
         if not is_valid:
-            print("Nota inválida")
+            print(f"Nota inválida ({MIN_GRADE} a {MAX_GRADE}, usa punto decimal)")
 
     names.append(name_input)
     grades.append(grade)
@@ -29,11 +32,29 @@ total = 0.0
 
 print("\n--- Reporte ---")
 for i in range(len(names)):
-    print(f"{names[i]}: {grades[i]}")
+    print(f"{names[i]}: {grades[i]:.2f}")
     total += grades[i]
 
-# Calculate the average
-average = total / len(grades)
+# ranking of students from top to lower
+sorted_names = names[:]
+sorted_grades = grades[:]
+swapped = True
+pass_count = 0
+
+print("\n--- Ranking de Estudiantes ---")
+while swapped:
+    swapped = False
+
+    for i in range(len(sorted_grades) - 1 - pass_count):
+        if sorted_grades[i] < sorted_grades[i + 1]:
+            sorted_grades[i], sorted_grades[i + 1] = sorted_grades[i + 1], sorted_grades[i]
+            sorted_names[i], sorted_names[i + 1] = sorted_names[i + 1], sorted_names[i]
+            swapped = True
+
+    pass_count += 1
+
+for i in range(len(sorted_grades)):
+    print(f"{i + 1}. {sorted_names[i]} - {sorted_grades[i]:.2f}")
 
 # Find the highest and lowest grades and who got them
 highest_names = []
@@ -53,6 +74,8 @@ for i in range(len(grades)):
     if lowest_grade == grades[i]:
         lowest_names.append(names[i])
 
+# Calculate the average
+average = total / len(grades)
 print(f"\nPromedio: {average:.2f}")
 
 highest_names_text = ", ".join(highest_names)
