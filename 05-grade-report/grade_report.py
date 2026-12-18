@@ -2,6 +2,7 @@
 names = []
 grades = []
 STUDENT_COUNT = 5
+PASSING_GRADE = 7
 MIN_GRADE = 0
 MAX_GRADE = 10
 
@@ -28,9 +29,9 @@ for i in range(STUDENT_COUNT):
     grades.append(grade)
 
 # Display individual results and accumulate total
+print("\n--- Reporte ---")
 total = 0.0
 
-print("\n--- Reporte ---")
 for i in range(len(names)):
     print(f"{names[i]}: {grades[i]:.2f}")
     total += grades[i]
@@ -56,6 +57,23 @@ while swapped:
 for i in range(len(sorted_grades)):
     print(f"{i + 1}. {sorted_names[i]} - {sorted_grades[i]:.2f}")
 
+# summary of students who passed and failed
+print("\n--- Conteo de aprobados y reprobados ---")
+passed_count = 0
+failed_count = 0
+
+for i in range(len(grades)):
+    if grades[i] >= PASSING_GRADE:
+        passed_count += 1
+    else:
+        failed_count += 1
+
+print(f"Aprobados: {passed_count} | Reprobados: {failed_count}")
+
+# Calculate the average
+average = total / len(grades)
+print(f"\nPromedio: {average:.2f}")
+
 # Find the highest and lowest grades and who got them
 highest_names = []
 highest_grade = grades[0]
@@ -73,10 +91,6 @@ for i in range(len(grades)):
         highest_names.append(names[i])
     if lowest_grade == grades[i]:
         lowest_names.append(names[i])
-
-# Calculate the average
-average = total / len(grades)
-print(f"\nPromedio: {average:.2f}")
 
 highest_names_text = ", ".join(highest_names)
 lowest_names_text = ", ".join(lowest_names)
